@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Antrian Sekolah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistem Antrian Sekolah</h1>
+        <p>Layanan Administrasi Sekolah</p>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Ambil Nomor Antrian</h2>
+            <label for="nama">Nama Pengunjung</label>
+            <input type="text" id="nama" placeholder="Masukkan nama">
+            <label for="layanan">Kategori Layanan</label>
+            <select id="layanan">
+                <option value="Administrasi">Administrasi</option>
+                <option value="Surat Menyurat">Surat Menyurat</option>
+                <option value="Keuangan">Keuangan</option>
+                <option value="Kesiswaan">Kesiswaan</option>
+            </select>
+            <button onclick="ambilAntrian()">Ambil Nomor</button>
+            <div class="nomor">
+                <p>Nomor Antrian Anda</p>
+                <h1 id="nomorAnda">-</h1>
+            </div>
+        </section>
+        <section class="card">
+            <h2>Panel Petugas</h2>
+            <div class="sekarang">
+                <p>Nomor Sedang Dipanggil</p>
+                <h1 id="nomorSekarang">-</h1>
+            </div>
+            <button onclick="panggilBerikutnya()">Panggil Berikutnya</button>
+            <button class="ulang" onclick="ulangPanggilan()">Ulangi Panggilan</button>
+            <h3>Daftar Antrian</h3>
+            <ul id="daftarAntrian"></ul>
+            <button class="reset" onclick="resetAntrian()">Reset Antrian</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

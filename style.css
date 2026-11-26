@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5fb;
+    color: #17233d;
+}
+
+header {
+    background: #315cf5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 { margin-bottom: 8px; }
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.card h2 { margin-bottom: 20px; }
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background: #315cf5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background: #2348d8; }
+
+.nomor, .sekarang {
+    margin-top: 20px;
+    padding: 25px;
+    text-align: center;
+    background: #eef2ff;
+    border-radius: 12px;
+}
+
+.nomor h1, .sekarang h1 {
+    font-size: 45px;
+    color: #315cf5;
+    margin-top: 10px;
+}
+
+.ulang { background: #64748b; }
+.reset { background: #e34b59; }
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #f1f5fb;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+@media (max-width: 750px) {
+    main { grid-template-columns: 1fr; }
+}
